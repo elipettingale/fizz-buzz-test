@@ -7,7 +7,7 @@
     }
   ],
   "require": {
-    "phpunit/phpunit": "6.3.0"
+    "phpunit/phpunit": "12.5.22"
   },
   "autoload": {
     "files" : ["app/functions.php"]
